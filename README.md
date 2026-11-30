@@ -1,4 +1,4 @@
-# Data transfer checks
+# Data Transfer Checks
 
 A small Python project that checks two CSV files before and after a data transfer.
 

@@ -6,7 +6,7 @@ Moving a file is only part of the job. These checks help spot missing records, b
 
 ## Test console
 
-A recorded test run, showing each check and its result. Generate the report with `python render_report.py` after installing the requirements.
+A recorded test run, showing each check and its result. Generate the report with `python render_report.py` after installing the requirements. Open the generated `build/index.html` in your browser.
 
 ![Results from running the six checks](docs/preview.png)
 

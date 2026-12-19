@@ -28,7 +28,7 @@ python -m pip install -r requirements.txt
 python -m pytest -v
 ```
 
-The sample inputs are `data/source_system_a.csv` (before transfer) and `data/target_system_b.csv` (after transfer). The `tests/` folder contains the six checks.
+The sample inputs are [the source CSV](data/source_system_a.csv) (before transfer) and [the target CSV](data/target_system_b.csv) (after transfer). The `tests/` folder contains the six checks.
 
 ## What these checks do not prove
 

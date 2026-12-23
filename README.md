@@ -2,7 +2,7 @@
 
 A small Python project that checks two CSV files before and after a data transfer.
 
-Moving a file is only part of the job. These checks help spot missing records, blank customer IDs and repeated order numbers before the new file is used for reporting.
+Moving a file is only part of the job. These checks flag differences in row counts, blank customer IDs and repeated order numbers before the new file is used for reporting.
 
 ## Test console
 
